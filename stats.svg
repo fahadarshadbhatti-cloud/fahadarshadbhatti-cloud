@@ -60,7 +60,7 @@
 <text x="32" y="205" font-size="104" fill="#39d353" font-weight="700">537</text>
 </g>
 <text x="38" y="246" font-size="25" fill="#e6edf3" >in the last 365 days</text>
-<text x="38" y="279" font-size="18" fill="#7d8590" >2025-12-01 — 2026-11-30 · UTC</text>
+<text x="38" y="279" font-size="18" fill="#7d8590" >2025-12-03 — 2026-12-02 · UTC</text>
 <path d="M36 308 H804" stroke="#30363d"/>
 <text x="38" y="346" font-size="22" fill="#7d8590" >active days</text>
 <g class="number-steps" visibility="hidden">
@@ -233,82 +233,88 @@
 <path d="M78 558.00 H804" stroke="#30363d" stroke-opacity=".65"/>
 <text x="64" y="563.00" font-size="16" fill="#7d8590" text-anchor="end">200</text>
 <g><title>2025-12: 0 contributions (window only)</title>
-<g class="bar" style="transform-origin:90.70px 764px;animation:grow .55s ease 0.30s both">
-<rect x="90.70" y="764.00" width="35.09" height="0.00" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:89.73px 764px;animation:grow .55s ease 0.30s both">
+<rect x="89.73" y="764.00" width="32.39" height="0.00" rx="2" fill="#26a641" />
 </g>
-<text x="108.25" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Dec</text>
+<text x="105.92" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Dec</text>
 </g>
 <g><title>2026-01: 0 contributions (window only)</title>
-<g class="bar" style="transform-origin:151.21px 764px;animation:grow .55s ease 0.34s both">
-<rect x="151.21" y="764.00" width="35.09" height="0.00" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:145.57px 764px;animation:grow .55s ease 0.34s both">
+<rect x="145.57" y="764.00" width="32.39" height="0.00" rx="2" fill="#26a641" />
 </g>
-<text x="168.75" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Jan</text>
+<text x="161.77" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Jan</text>
 </g>
-<path d="M138.50 548 V810" stroke="#30363d" stroke-dasharray="3 5"/>
+<path d="M133.85 548 V810" stroke="#30363d" stroke-dasharray="3 5"/>
 <g><title>2026-02: 0 contributions (window only)</title>
-<g class="bar" style="transform-origin:211.71px 764px;animation:grow .55s ease 0.38s both">
-<rect x="211.71" y="764.00" width="35.09" height="0.00" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:201.42px 764px;animation:grow .55s ease 0.38s both">
+<rect x="201.42" y="764.00" width="32.39" height="0.00" rx="2" fill="#26a641" />
 </g>
-<text x="229.25" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Feb</text>
+<text x="217.62" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Feb</text>
 </g>
 <g><title>2026-03: 13 contributions (window only)</title>
-<g class="bar" style="transform-origin:272.20px 764px;animation:grow .55s ease 0.42s both">
-<rect x="272.20" y="750.61" width="35.09" height="13.39" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:257.27px 764px;animation:grow .55s ease 0.42s both">
+<rect x="257.27" y="750.61" width="32.39" height="13.39" rx="2" fill="#26a641" />
 </g>
-<text x="289.75" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Mar</text>
+<text x="273.46" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Mar</text>
 </g>
 <g><title>2026-04: 112 contributions (window only)</title>
-<g class="bar" style="transform-origin:332.70px 764px;animation:grow .55s ease 0.46s both">
-<rect x="332.70" y="648.64" width="35.09" height="115.36" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:313.11px 764px;animation:grow .55s ease 0.46s both">
+<rect x="313.11" y="648.64" width="32.39" height="115.36" rx="2" fill="#26a641" />
 </g>
-<text x="350.25" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Apr</text>
+<text x="329.31" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Apr</text>
 </g>
 <g><title>2026-05: 75 contributions (window only)</title>
-<g class="bar" style="transform-origin:393.20px 764px;animation:grow .55s ease 0.50s both">
-<rect x="393.20" y="686.75" width="35.09" height="77.25" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:368.96px 764px;animation:grow .55s ease 0.50s both">
+<rect x="368.96" y="686.75" width="32.39" height="77.25" rx="2" fill="#26a641" />
 </g>
-<text x="410.75" y="794" font-size="17" fill="#7d8590" text-anchor="middle">May</text>
+<text x="385.15" y="794" font-size="17" fill="#7d8590" text-anchor="middle">May</text>
 </g>
 <g><title>2026-06: 46 contributions (window only)</title>
-<g class="bar" style="transform-origin:453.70px 764px;animation:grow .55s ease 0.54s both">
-<rect x="453.70" y="716.62" width="35.09" height="47.38" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:424.80px 764px;animation:grow .55s ease 0.54s both">
+<rect x="424.80" y="716.62" width="32.39" height="47.38" rx="2" fill="#26a641" />
 </g>
-<text x="471.25" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Jun</text>
+<text x="441.00" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Jun</text>
 </g>
 <g><title>2026-07: 32 contributions (window only)</title>
-<g class="bar" style="transform-origin:514.21px 764px;animation:grow .55s ease 0.58s both">
-<rect x="514.21" y="731.04" width="35.09" height="32.96" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:480.65px 764px;animation:grow .55s ease 0.58s both">
+<rect x="480.65" y="731.04" width="32.39" height="32.96" rx="2" fill="#26a641" />
 </g>
-<text x="531.75" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Jul</text>
+<text x="496.85" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Jul</text>
 </g>
 <g><title>2026-08: 11 contributions (window only)</title>
-<g class="bar" style="transform-origin:574.71px 764px;animation:grow .55s ease 0.62s both">
-<rect x="574.71" y="752.67" width="35.09" height="11.33" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:536.50px 764px;animation:grow .55s ease 0.62s both">
+<rect x="536.50" y="752.67" width="32.39" height="11.33" rx="2" fill="#26a641" />
 </g>
-<text x="592.25" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Aug</text>
+<text x="552.69" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Aug</text>
 </g>
 <g><title>2026-09: 58 contributions (window only)</title>
-<g class="bar" style="transform-origin:635.21px 764px;animation:grow .55s ease 0.66s both">
-<rect x="635.21" y="704.26" width="35.09" height="59.74" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:592.34px 764px;animation:grow .55s ease 0.66s both">
+<rect x="592.34" y="704.26" width="32.39" height="59.74" rx="2" fill="#26a641" />
 </g>
-<text x="652.75" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Sep</text>
+<text x="608.54" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Sep</text>
 </g>
 <g><title>2026-10: 152 contributions (window only)</title>
-<g class="bar" style="transform-origin:695.71px 764px;animation:grow .55s ease 0.70s both">
-<rect x="695.71" y="607.44" width="35.09" height="156.56" rx="2" fill="#39d353" />
+<g class="bar" style="transform-origin:648.19px 764px;animation:grow .55s ease 0.70s both">
+<rect x="648.19" y="607.44" width="32.39" height="156.56" rx="2" fill="#39d353" />
 </g>
-<text x="713.25" y="595.44" font-size="17" fill="#e6edf3" text-anchor="middle">152</text>
-<text x="713.25" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Oct</text>
+<text x="664.38" y="595.44" font-size="17" fill="#e6edf3" text-anchor="middle">152</text>
+<text x="664.38" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Oct</text>
 </g>
 <g><title>2026-11: 38 contributions (window only)</title>
-<g class="bar" style="transform-origin:756.21px 764px;animation:grow .55s ease 0.74s both">
-<rect x="756.21" y="724.86" width="35.09" height="39.14" rx="2" fill="#26a641" />
+<g class="bar" style="transform-origin:704.04px 764px;animation:grow .55s ease 0.74s both">
+<rect x="704.04" y="724.86" width="32.39" height="39.14" rx="2" fill="#26a641" />
 </g>
-<text x="773.75" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Nov</text>
+<text x="720.23" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Nov</text>
 </g>
-<path d="M82.00 816 H134.50" stroke="#30363d"/>
-<text x="108.25" y="839" font-size="17" fill="#7d8590" text-anchor="middle">2025</text>
-<path d="M142.50 816 H800.00" stroke="#30363d"/>
-<text x="471.25" y="839" font-size="17" fill="#7d8590" text-anchor="middle">2026</text>
+<g><title>2026-12: 0 contributions (window only)</title>
+<g class="bar" style="transform-origin:759.88px 764px;animation:grow .55s ease 0.78s both">
+<rect x="759.88" y="764.00" width="32.39" height="0.00" rx="2" fill="#26a641" />
+</g>
+<text x="776.08" y="794" font-size="17" fill="#7d8590" text-anchor="middle">Dec</text>
+</g>
+<path d="M82.00 816 H129.85" stroke="#30363d"/>
+<text x="105.92" y="839" font-size="17" fill="#7d8590" text-anchor="middle">2025</text>
+<path d="M137.85 816 H800.00" stroke="#30363d"/>
+<text x="468.92" y="839" font-size="17" fill="#7d8590" text-anchor="middle">2026</text>
 <text x="38" y="866" font-size="14" fill="#7d8590" >Edge months include only dates inside the 365-day window.</text>
 </g></svg>
